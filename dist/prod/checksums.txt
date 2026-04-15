@@ -1,0 +1,4 @@
+83014a73bb72fe8bc99eff81a4c0d30be847d06652f396109636f647a58d1194  moji-use-weather-darwin-arm64.tar.gz
+84d71014bf053389227037ebe6b92243ff270fc181ea7bf3f8dae71e3f314f18  moji-use-weather-darwin-x64.tar.gz
+3b0515a192feaed0f501c57be9654189a2227df7eddc203bc58226e5c3dddc5b  moji-use-weather-linux-x64.tar.gz
+6dd39e7065fab5bad789d29492094d864a12f09300475035dcfdfeef5a816ba7  moji-use-weather-win-x64.zip
